@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  background: #fef7ff;
+  color: #1d1b20;
+  font-family: Roboto, Arial, sans-serif;
+}
+
+/* Largeur de téléphone, centrée, comme dans les captures du TP */
+.page {
+  max-width: 420px;
+  min-height: 100vh;
+  margin: 0 auto;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* ----- Barre du haut ----- */
+.app-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+}
+.app-bar h1 { font-size: 20px; margin: 0; font-weight: 400; }
+.icon-btn {
+  background: none; border: none; cursor: pointer;
+  font-size: 20px; padding: 4px;
+}
+.content { padding: 24px 16px; }
+
+/* ----- Drawer ----- */
+.overlay {
+  position: fixed; inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 10;
+}
+.drawer {
+  position: fixed; top: 0; left: 0;
+  width: 280px; height: 100vh;
+  background: #f3edf7;
+  z-index: 11;
+  transform: translateX(-100%);  /* caché hors de l'écran */
+  transition: transform 0.25s;   /* animation de glissement */
+}
+.drawer.open { transform: translateX(0); } /* visible */
+
+.drawer-header {
+  background: #2196f3;           /* bleu avant connexion */
+  color: #fff;
+  height: 140px;
+  box-sizing: border-box;
+  padding: 16px;
+  font-size: 24px;
+}
+.drawer-header.user {           /* violet après connexion */
+  background: #6750a4;
+  height: auto;
+  font-size: 14px;
+}
+.avatar {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: #fff; color: #6750a4;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px; font-weight: bold; margin-bottom: 12px;
+}
+.user-name { margin: 0; font-weight: 500; }
+.user-email { margin: 2px 0 0; font-size: 12px; }
+
+.drawer-item {
+  display: block; width: 100%; text-align: left;
+  padding: 16px; background: none; border: none;
+  font-size: 15px; cursor: pointer;
+}
+.drawer-item:hover { background: #e8def8; }
+
+/* ----- Formulaire ----- */
+.form { padding: 16px; }
+.field { margin-bottom: 16px; }
+.input-row {
+  display: flex; align-items: center; gap: 12px;
+  border-bottom: 1px solid #79747e;
+}
+.input-row:focus-within { border-bottom: 2px solid #6750a4; }
+.input-row input {
+  flex: 1; border: none; outline: none; background: none;
+  padding: 10px 0; font-size: 16px;
+}
+.error { color: #b3261e; font-size: 12px; margin: 4px 0 0; }
+.primary-btn {
+  display: block; margin: 24px auto 0;
+  padding: 10px 24px; border: none; border-radius: 20px;
+  background: #e8def8; color: #6750a4; font-weight: bold; cursor: pointer;
+}
