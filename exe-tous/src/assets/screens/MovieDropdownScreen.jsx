@@ -57,12 +57,12 @@ function MovieDropdownScreen() {
 
   // wen cours de chargment 
   if (isLoading) {
-    return <p className="text-center mt-10 text-gray-600">Chargment .....</p>;
+    return <p className="text-center mt-10 text-base-content/70">Chargment .....</p>;
   }
 
   // ila kan xi probleme
   if (error) {
-    return <p className="text-center mt-10 text-red-600">{error}</p>;
+    return <p className="text-center mt-10 text-error">{error}</p>;
   }
 
   // on cherche le film
@@ -86,7 +86,7 @@ function MovieDropdownScreen() {
        */}
       <div className="mb-6">
         <select
-          className="w-full border border-gray-300 rounded-lg px-4 py-2.5 bg-white text-gray-800 shadow-sm focus:outline-none focus:border-blue-500"
+          className="w-full border border-base-300 rounded-lg px-4 py-2.5 bg-base-100 text-base-content shadow-sm focus:outline-none focus:border-primary"
           value={selectedId ?? ""}
           onChange={(event) => {
             // AJOUT : l'item "Charger plus" a été choisi
@@ -113,7 +113,7 @@ function MovieDropdownScreen() {
 
       {/*affichage avec conditionnment si ca existe ou non*/}
       {selectedMovie && (
-        <div className="flex flex-col md:flex-row bg-white border border-gray-200 rounded-lg shadow-md overflow-hidden">
+        <div className="flex flex-col md:flex-row bg-base-100 border border-base-300 rounded-lg shadow-md overflow-hidden">
           {selectedMovie.posterPath ? (
             <img
               className="w-full md:w-64 h-96 object-cover"
@@ -121,18 +121,18 @@ function MovieDropdownScreen() {
               alt={selectedMovie.title}
             />
           ) : (
-            <div className="w-full md:w-64 h-96 bg-gray-200 flex items-center justify-center text-5xl">
+            <div className="w-full md:w-64 h-96 bg-base-300 flex items-center justify-center text-5xl">
               🎬
             </div>
           )}
 
           {/* Zone d'informations : titre et résumé */}
           <div className="p-6 flex flex-col justify-center">
-            <h2 className="text-2xl font-bold text-gray-900 mb-3">
+            <h2 className="text-2xl font-bold text-base-content mb-3">
               {selectedMovie.title}
             </h2>
             {/* les vedrification ainsi wxax makayn descriptif wxal xi l3ba*/}
-            <p className="text-gray-600 leading-relaxed">
+            <p className="text-base-content/70 leading-relaxed">
               {selectedMovie.overview || "Aucun résumé disponible en français."}
             </p>
           </div>

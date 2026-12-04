@@ -26,7 +26,7 @@ export default function TodoList() {
     };
     return(
         <div className="max-w-2xl mx-auto mt-10 px-4">
-            <h1 className="text-3xl font-bold text-center text-black mb-5">To DO List Adnane</h1>
+            <h1 className="text-3xl font-bold text-center text-base-content mb-5">To DO List Adnane</h1>
             
             {/*Formulairer d ajout */}
             <form onSubmit={handleAjouter} className="mb-6">
@@ -35,7 +35,7 @@ export default function TodoList() {
                 placeholder="Nouvelle Tache"
                 value={nvTache}
                 onChange={(e)=>setNvTache(e.target.value)}
-                className="w-full border border-gray-400 px-3 py-2 text-gray-700 focus:outline-none focus:border-blue-500 mb-3"
+                className="w-full border border-base-300 bg-base-100 text-base-content px-3 py-2 focus:outline-none focus:border-primary mb-3"
                 />
                 <button type="submit" className="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 text-center">
                     Ajouter
@@ -43,10 +43,10 @@ export default function TodoList() {
             </form>
             {/*Liste des taches */}
             {taches.length>0&&(
-                <ul className="divide-y divide-gray-200 border-b border-gray-200">
+                <ul className="divide-y divide-base-300 border-b border-base-300">
                    {taches.map((tache,index)=>(
                          <li key={index} className="flex items-center justify-between py-3 px-2">
-                           <span className="text-gray-500">{tache}</span>
+                           <span className="text-base-content/80">{tache}</span>
                            <button
                         onClick={()=> handleSupprimer(index)}
                         className="bg-rose-600 hover:bg-rose-700 text-white text-sm px-4 py-1.5 rounded-sm"

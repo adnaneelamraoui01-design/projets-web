@@ -21,19 +21,19 @@ export default function Login(){
     };
     return (
         //la grande dfentre li haza zkopulxi
-        <div className="min-h-screen flex items-center justify-center bg-gray-50 px-4">
+        <div className="min-h-screen flex items-center justify-center bg-base-200 px-4">
             {/*la fenetre sghira li fioha les info */} 
-            <div className="max-w-md w-full bg-white p-8 border border-gray-200 rounded shadow-sm">
-                <h1 className="font-bold text-center text-gray-900 mb-6">Connexion</h1>
+            <div className="max-w-md w-full bg-base-100 text-base-content p-8 border border-base-300 rounded shadow-sm">
+                <h1 className="font-bold text-center text-base-content mb-6">Connexion</h1>
                     {erreur &&(
-                        <p className="text-red-600 text-sm text-center mb-4">{erreur}</p>
+                        <p className="text-error text-sm text-center mb-4">{erreur}</p>
                     )}
                     <form
                     onSubmit={handleSubmit}
                     className="space-y-4"
                     >
                         <div>
-                            <label className="block text-sm font-medium text-gray-700">
+                            <label className="block text-sm font-medium text-base-content">
                                 Email
                             </label>
                             <input
@@ -41,12 +41,12 @@ export default function Login(){
                             placeholder="metter votre mail ici"
                             value={email}
                             onChange={(e)=> setEmail(e.target.value)}
-                            className="w-full px-3 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
+                            className="w-full px-3 py-2 border border-base-300 bg-base-100 text-base-content rounded focus:outline-none focus:border-primary"
                             /> 
                         </div>
                         {/*mdp */}
                         <div>
-                            <label className="block text-sm font-medium text-gray-700">
+                            <label className="block text-sm font-medium text-base-content">
                                 Password
                             </label>
                             <input
@@ -54,11 +54,12 @@ export default function Login(){
                             value={password}
                             placeholder="....."
                             onChange={(e)=> setPassword(e.target.value)}
+                            className="w-full px-3 py-2 border border-base-300 bg-base-100 text-base-content rounded focus:outline-none focus:border-primary"
                             />
                         </div>
                         <button
                         type="submit"
-                        className="w-full px-3 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500">
+                        className="w-full px-3 py-2 border border-base-300 bg-base-100 text-base-content hover:bg-base-200 rounded focus:outline-none focus:border-primary">
                             Se Connecter
                         </button>
 
