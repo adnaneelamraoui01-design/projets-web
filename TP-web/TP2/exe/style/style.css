@@ -1,0 +1,298 @@
+
+fieldset {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 2px solid #3498db;
+    border-radius: 8px;
+}
+legend {
+    color: #072e56;
+    background-color: #eaf2f8;
+    padding: 8px 15px;
+    border-left: 8px solid #3498db;
+    border-right: 9px solid #3498db;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+    /* exe*/
+#zone1 {
+    background-color: aqua;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+/*rxe3*/
+#message {
+    font-weight: bold;
+}
+
+.erreur {
+    color: #b00020;
+}
+
+.succes {
+    color: #1b7f3b;
+}
+/*exe42*/
+#exe42 {
+    width: 240px;
+    margin: auto;
+    padding: 12px;
+    border: 10px solid #0e0ede;
+    border-radius: 15px;
+    background-color: #f7f7f7;
+}
+
+#ecran {
+    height: 30px;
+    line-height: 30px;
+    padding: 0 8px;
+    margin-bottom: 10px;
+    text-align: right;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.tab {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+
+.tab button {
+    height: 40px;
+    font-size: 16px;
+    background-color: #eee;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.tab button:hover {
+    background-color: #ddd;
+}
+
+.zero {
+    grid-column: span 3;
+}
+/*exe 5*/
+.carouselprinci{
+  width: 500px;
+  overflow: hidden;
+  position: relative;
+  margin: 0 auto;
+}
+.carousl{
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+.ca{
+      width: 100%;
+  flex-shrink: 0
+}//exe5
+#lise{
+  list-style: none;
+}
+.menu {
+  width: 200px;
+}
+#
+#lise li a {
+  display: block;
+  padding: 10px;
+  color: #2b4156;
+}
+
+#lise li a:hover {
+  background-color: #bdc3c7;
+}
+
+/* Classe qui cache la liste */
+.res {
+  display: none;
+}
+#gestion {
+  width: 100%;
+  padding: 10px;
+  background-color: #a8bfd7;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+/*exe7*/
+#chrono{
+    color: red;
+    background-color: black;
+    width: 90%;
+    padding: 50px;
+    cursor: pointer;
+    font-family: cursive;
+    
+}/*exe8*/
+#bt1-8{
+    background-color: #3498db;
+}
+#bt2-8{
+    background-color: #be4929;
+}
+.boite{
+    width: 147px;
+    height: 180px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family:serif ;
+    cursor: pointer;
+}
+.exe8{
+   display: flex;
+    flex-direction: row; 
+    gap: 50px;
+}
+.groupe{
+    border:16px black solid; 
+    width: 280px;
+    height: 150px;
+    border-radius: 20px;
+}
+#tache{
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}/*exe10*/
+#bto,#btf{
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer; 
+  padding: 10px 24px;
+  font-size: 16px;
+  font-family: cursive;
+}
+
+.notif{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #b4ae0a;
+}
+/*exe15*/
+#bt15{
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    padding: 10px ;
+    background-color: purple;
+    color:black;
+}
+body.sombre{
+    background-color: #222;
+      color: white;
+}
+.exe15{
+    text-align:right;
+}
+/*exe15*/
+.exe13{
+    text-align: center;
+}
+.barre{
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 0 15px 0 0;
+    background-color: #bbb;
+}
+#progression{
+    width: 0%;
+    background-color: rgb(34, 133, 190);
+    color: white;
+    padding: 10px 0;
+}
+#bt13{
+    cursor: pointer;
+    background-color:  rgb(214, 116, 11);
+    border: none;
+    border-radius: 8px;
+    height: 40px;
+    
+}
+/*exe14*/
+.zones {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  font-family:cursive;
+}
+.zone {
+  width: 200px;
+  min-height: 200px;
+  border: 2px dashed #888;
+  border-radius: 6px;
+  padding: 10px;
+}
+.element {
+  background-color: #43a047;
+  color: white;
+  padding: 300px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  cursor: move;
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+/*exe12*/
+.exe12{
+    text-align: center;
+}
+#info12{
+    font-weight: bold;
+}
+#conteneur12{
+    display: flex;
+    gap: 100px;
+}
+.bloc12{
+    flex: 1;
+    background-color:rgb(12, 87, 130); 
+    color: whitesmoke;
+    padding: 20px;
+    border-radius: 12px;
+}
+/*exe11*/
+.conteneur11{
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.h12{
+    text-align: center;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: red;
+}
+#rech{
+    width: 100%;
+    padding:0 10px 0 0;
+    box-sizing: border-box;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;/*les cellueles adj fusionne en une seule ligne*/
+}
+td{
+    padding: 10px;
+    border-bottom: 1px solid rgb(193, 88, 88);
+}

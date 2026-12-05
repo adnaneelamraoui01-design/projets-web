@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TD2</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <form id="exe">
+    <fieldset>
+        <legend id="exe1">Exercice 1</legend>
+        <div id="zone1">
+                <p>Paragraphe à colorer</p>
+            </div>
+            <button type="button" onclick="changerdecouleur()">Changer la couleur</button>
+    </fieldset>
+    <fieldset>
+        <legend>Exercice 2</legend>
+        <p id="exe2">Texte à afficher puis à masquer</p>
+            <button type="button" id="btnMasquer" onclick="masqaff()">Masquer</button>
+    </fieldset>
+    <fieldset>
+        <legend id="exe3">Exercice 3</legend>
+        <label>Nom:
+            <input type="text" id="Nom">
+        </label><br>
+        <label>Email:
+            <input type="email" id="email">
+        </label><br>
+        <button type="button" onclick="validerleformulaire()">Enregister</button>
+        <p id="message"></p>
+    </fieldset>
+    <fieldset>
+        <legend id="exe41">Exercice 4.1</legend>
+        saisir le 1er nombre:<input type="number" placeholder="n1" id="n1">
+        saisir le 2eme nombre:<input type="number" placeholder="n2" id="n2"><br>
+        <button type="button" onclick="addition()">+</button>
+        <button type="button" onclick="moins()">-</button>
+        <button type="button" onclick="multiplication()">*</button>
+        <button type="button" onclick="division()">/</button> <br>
+        resultat =<input type="text" placeholder="0" id="res" readonly>
+
+        
+    </fieldset>
+<fieldset>
+    <legend>Exercice 4.2</legend>
+    <div id="exe42">
+
+        <div id="ecran">0</div>
+
+        <div class="tab">
+            <button type="button" onclick="effacer()">C</button>
+            <button type="button" onclick="retour()">&#9003;</button>
+            <button type="button" onclick="ajouter('/')">/</button>
+            <button type="button" onclick="ajouter('*')">*</button>
+
+            <button type="button" onclick="ajouter('7')">7</button>
+            <button type="button" onclick="ajouter('8')">8</button>
+            <button type="button" onclick="ajouter('9')">9</button>
+            <button type="button" onclick="ajouter('-')">-</button>
+
+            <button type="button" onclick="ajouter('4')">4</button>
+            <button type="button" onclick="ajouter('5')">5</button>
+            <button type="button" onclick="ajouter('6')">6</button>
+            <button type="button" onclick="ajouter('+')">+</button>
+
+            <button type="button" onclick="ajouter('1')">1</button>
+            <button type="button" onclick="ajouter('2')">2</button>
+            <button type="button" onclick="ajouter('3')">3</button>
+            <button type="button" onclick="egal()">=</button>
+
+            <button type="button" class="zero" onclick="ajouter('0')">0</button>
+            <button type="button" onclick="ajouter('.')">.</button>
+        </div>
+
+    </div>
+</fieldset>
+    <fieldset>
+        <legend id="exe5">Exercice 5</legend>
+        <div class="carouselprinci">
+            <div class="carousl">
+                <img src="image/images.png" alt="i1" class="ca p">
+                <img src="image/images2.png" alt="i2"class="ca">
+                <img src="image/images3.jpg" alt="i3"class="ca">
+                </div>
+
+        <button type="button" onclick="precedent()" id="bt1">precedent</button>
+        <button type="button" onclick="suivant()" id="bt2">suivant</button></div>
+        
+
+    </fieldset>
+    <fieldset>
+        <legend id="exe6">Exercice 6</legend>
+        <div class="menu"> 
+            <button id="gestion">Menu</button>
+                <ul id="lise" class="res">
+                    <li><a href="#">Reservation</a></li>
+                    <li><a href="#">contact</a></li>
+                    <li><a href="#">adresse</a></li>
+                </ul>
+            
+        </div>
+    </fieldset>
+    <fieldset>
+        <legend id="exe7">Exercice 7</legend>
+        <p id="chrono">temps ecouler :0 seconde</p>
+    </fieldset>
+    <fieldset>
+        <legend id="exe8">Exercice 8</legend>
+        <div class="exe8">
+        <div class="boite" id="bt1-8">pass la souris ici</div>
+        <div class="boite" id="bt2-8">pass la souris ici</div></div>
+
+    </fieldset>
+    <fieldset>
+        <legend id="exe9">Exercice 9</legend>
+        <div class="groupe">
+        <input type="text" placeholder="Ajouter une tache" id="tache">
+        <button type="button" onclick="Ajouter()">Ajouter</button>
+        <ul id="liste"></ul>
+    </div>
+    </fieldset>
+    <fieldset>
+        <legend id="exe10">Exercice 10</legend>
+        <button id="bto" type="button" onclick="ouvrir()">Ouvrir</button>
+        <div id="notif" class="notif">
+            <div class="contenu">
+                <h2>NOTIFICATION</h2>
+                <p>message envoye chere professeur</p>
+                <button id="btf" type="button" onclick="fermer()" >Fermer</button>
+            </div>
+        </div>
+    </fieldset>
+    <fieldset>
+        <legend id="exe11">Exercice 11</legend>
+        <div class="conteneur11">
+            <h2 class="h12">liste de produits</h2>
+            <input type="text" id="rech" placeholder="vous chercher quel produit ?" oninput="filtrer()"><!--il recupere et chercehe l ennonce-->
+            <table id="tableau">
+                <tbody>
+                    <tr><td>New COLLECTION</td></tr>
+                    <tr><td>JEANS</td></tr>
+                    <tr><td>PULSS|GILETS</td></tr>
+                    <tr><td>CHEMISES</td></tr>
+                    <tr><td>BOMBER</td></tr>
+                    <tr><td>POLO</td></tr>
+                    <tr><td>JOGGINS</td></tr>
+
+                </tbody>
+            </table>
+
+        </div>
+    </fieldset>
+<fieldset>
+    <legend id="exe12">Exercice 12</legend>
+    <div class="exe12">
+        <h2>Responsive avec JS</h2>
+        <p id="info12"></p>
+        <div id="conteneur12">
+            <div class="bloc12">Bloc 1</div>
+            <div class="bloc12">Bloc 2</div>
+            <div class="bloc12">Bloc 3</div>
+            <div class="bloc12" id="bloc12_4">Bloc 4</div>
+            <div class="bloc12" id="bloc12_5">Bloc 5</div>
+        </div>
+    </div>
+</fieldset>
+    <fieldset>
+        <legend id="exe13">Exercice 13</legend>
+        <div class="exe13">
+            <h2>barre de progression</h2>
+            <div class="barre">
+            <div id="progression">0%</div></div>
+            <button type="button" id="bt13" onclick="avancer()">lancer la progression</button>
+        </div>
+
+    </fieldset>
+    <fieldset>
+        <legend id="exe14">Exercice 14</legend>
+        <div class="zones">
+            <div class="zone" ondragover="placer(event)" ondrop="deposer(event)">
+                <h3>Zone 1</h3>
+                <div class="element" id="e1" draggable="true" ondragstart="prendre(event)">Element 1</div>
+                <div class="element" id="e2" draggable="true" ondragstart="prendre(event)">Element 2</div>
+                <div class="element" id="e3" draggable="true" ondragstart="prendre(event)">Element 3</div>
+            </div>
+            <div class="zone" ondragover="placer(event)" ondrop="deposer(event)">
+                <h3>Zone de depot</h3>
+            </div>
+        </div>
+    </fieldset>
+  <!-- 
+ondragover: declenche lq l on fait passer un element qu on glisse desuus d une zone placer(event):appel fct js appel placer; 
+ondrop: decleche lq on releache l element dans une qui accepte le depot dans div : 
+draggable="true": indique si l element peut etre deplace par glisser deposer; 
+ondragestart="prendre(event)":/ 
+ondrag : declenche au debut du glissement; 
+-->
+
+    <fieldset>
+        <legend id="exe15">Exercice 15</legend>
+        <div class="exe15">
+            <button type="button" onclick="basculer()" id="bt15">changer theme</button>
+        </div>
+    </fieldset>
+</form>
+    
+
+
+
+
+
+
+
+
+
+
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>

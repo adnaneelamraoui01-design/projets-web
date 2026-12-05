@@ -1,0 +1,46 @@
+
+
+/* Style de liens de nav  */
+.navbar-nav .nav-link {
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+     color: rouge; 
+}
+
+
+/* Style de la bannière principale */
+.main-banner {
+    max-height: 450px;
+}
+
+.hero-banner-img {
+    height: 450px;
+    object-fit: cover;
+    filter: brightness(0.85);
+}
+
+/* benner dial solde */
+.banner-overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 85%;
+    max-width: 480px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(3px);
+}
+
+/* Image  */
+.product-img {
+    height: 320px;
+    object-fit: cover;
+    object-position: top;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .product-img {
+    transform: scale(1.02);
+}
+
+
+
+
+
