@@ -1,16 +1,7 @@
-# TP2 – JavaScript et manipulation du DOM
-
-## 📌 Description
-Ce TP regroupe **15 exercices** (16 mini-applications) de JavaScript côté client, réunis dans une seule page web (`exe/index.html`). Chaque exercice est présenté dans son propre bloc `<fieldset>`.
-
-Les notions travaillées :
-- sélection et modification d'éléments du DOM (`getElementById`, `querySelector`, `style`, `classList`) ;
-- gestion des événements (`onclick`, `addEventListener`, `mouseenter`, `oninput`, `onresize`) ;
-- création dynamique d'éléments (`createElement`, `appendChild`, `remove`) ;
-- minuteries (`setInterval`), stockage local (`localStorage`) et glisser-déposer (Drag & Drop).
+# TP2 – JavaScript 
 
 ## 🛠️ Technologies
-HTML5 · CSS3 · JavaScript (sans framework)
+HTML5 · CSS3 · JavaScript 
 
 ## 📁 Structure
 ```
@@ -136,13 +127,3 @@ TP2/
 
 ---
 
-## ▶️ Lancer le projet
-1. Cloner le dépôt :
-   ```bash
-   git clone https://github.com/adnaneelamraoui01-design/projets-web.git
-   ```
-2. Aller dans le dossier : `cd projets-web/TP-web/TP2/exe`
-3. Ouvrir `index.html` dans un navigateur.
-
-## 👤 Auteur
-AEA : étudiant en CP2, ENSA Fès (filière ILIA), Université Sidi Mohamed Ben Abdellah.
