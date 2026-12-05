@@ -1,28 +1,8 @@
 # 🛍️ ADNANE – Site web e-commerce de mode (`colle Web`)
 
-## 📌 Description
-Site vitrine d'une boutique de prêt-à-porter (inspiré de Lee Cooper, Borj Fès) réalisé en **HTML5**, **CSS3**, **Bootstrap 5** et **JavaScript**. Il se compose d'une page d'accueil et de trois pages de catégories (**Homme**, **Femme**, **Enfant**) qui présentent chacune 9 produits avec leur image, leur nom et leur prix en dirhams (DH).
+
 
 Le site est responsive : sur petit écran, la barre de navigation se transforme en menu burger.
-
-## 🛠️ Technologies
-- HTML5
-- CSS3 + **Bootstrap 5** (grille, cartes, navbar, boutons)
-- JavaScript (menu burger)
-
-## 📁 Structure
-```
-colle Web/
-├── princiapl.html     # page d'accueil
-├── homme.html         # catégorie Homme (9 produits)
-├── femme.html         # catégorie Femme (9 produits)
-├── enfant.html        # catégorie Enfant (9 produits)
-├── image/             # photos des produits et bannière
-├── style/             # bootstrap.min.css + style.css
-├── javascript/        # bootstrap.min.js + script.js
-├── screenShots/       # captures utilisées dans ce README
-└── README.md
-```
 
 ## ✨ Fonctionnalités
 - **Barre de navigation fixe** (`sticky-top`) : logo *ADNANE* (retour à l'accueil) et liens vers **HOMME**, **FEMME** et **ENFANT**.
@@ -63,13 +43,4 @@ Bannière promotionnelle, trois produits phares et boutons de redirection vers l
 
 ---
 
-## ▶️ Lancer le projet
-1. Cloner le dépôt :
-   ```bash
-   git clone https://github.com/adnaneelamraoui01-design/projets-web.git
-   ```
-2. Aller dans le dossier : `cd "projets-web/TP-web/colle Web"`
-3. Ouvrir `princiapl.html` dans un navigateur.
 
-## 👤 Auteur
-AEA : étudiant en ILIA1 (cycle ingénieur), ENSA Fès, Université Sidi Mohamed Ben Abdellah.
