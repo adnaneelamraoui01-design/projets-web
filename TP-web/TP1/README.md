@@ -1,10 +1,5 @@
 # TP1 – Développement Web (HTML / CSS / JavaScript)
 
-## 📌 Description
-Ce TP regroupe quatre exercices d'initiation au développement web côté client, réalisés avec **HTML5**, **CSS3** et **JavaScript** (sans framework). Chaque exercice est autonome : il possède son propre `index.html`, sa feuille de style et son script.
-
-L'objectif est de manipuler le **DOM**, de gérer les **événements** (clics sur des boutons), de traiter des **formulaires** et de réaliser de petits calculs et validations en JavaScript.
-
 ## 🛠️ Technologies
 - HTML5
 - CSS3
