@@ -1,10 +1,5 @@
 # TP1 – Développement Web (HTML / CSS / JavaScript)
 
-## 📌 Description
-Ce TP regroupe quatre exercices d'initiation au développement web côté client, réalisés avec **HTML5**, **CSS3** et **JavaScript** (sans framework). Chaque exercice est autonome : il possède son propre `index.html`, sa feuille de style et son script.
-
-L'objectif est de manipuler le **DOM**, de gérer les **événements** (clics sur des boutons), de traiter des **formulaires** et de réaliser de petits calculs et validations en JavaScript.
-
 ## 🛠️ Technologies
 - HTML5
 - CSS3
@@ -73,17 +68,4 @@ Exemple : 1 h 45 min 30 s + 10 h 20 min 40 s + 13 h 30 min 50 s = **1 jour 1 h 3
 
 ![Somme de temps](screenshots/exe4_somme.png)
 
----
-
-## ▶️ Lancer le projet
-1. Cloner le dépôt :
-   ```bash
-   git clone https://github.com/adnaneelamraoui01-design/projets-web.git
-   ```
-2. Aller dans le dossier : `cd projets-web/TP-web/TP1`
-3. Ouvrir le fichier `index.html` de l'exercice voulu (`exe1` à `exe4`) dans un navigateur.
-
-> Pour l'exercice 1, autoriser les fenêtres pop-up dans le navigateur (les boutons *Correction* et *Résultats* ouvrent une nouvelle fenêtre).
-
-## 👤 Auteur
-AEA – Étudiant en CP2, ENSA Fès (filière ILIA), Université Sidi Mohamed Ben Abdellah.
+-
