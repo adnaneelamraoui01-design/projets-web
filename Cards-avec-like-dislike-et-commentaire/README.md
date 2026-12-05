@@ -6,7 +6,7 @@ Ce projet est une application interactive développée avec **React.js** permett
 
 ## 📸 Aperçu du projet
 
-(![Aperçu de l'application](src/screensProjet/projet.jpg))
+![Aperçu de l'application](https://raw.githubusercontent.com/adnaneelamraoui01-design/projets-web/main/Cards-avec-like-dislike-et-commentaire/src/screensProjet/projet.jpg)
 
 ---
 
